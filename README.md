@@ -1,1 +1,1 @@
-Automação para manipulação de tabelas de atributos de arquivo vetorial
+Automatização para manipulação de tabelas de atributos de arquivo vetorial
